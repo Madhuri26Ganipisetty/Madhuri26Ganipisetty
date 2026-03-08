@@ -4,6 +4,7 @@
 <p align="center">
 📍 Andhra Pradesh, India <br>
 📧 madhuriganipisetty@gmail.com <br>
+🌐 <a href="https://madhuri26ganipisetty.github.io/madhuri-portfolio/">Portfolio</a> <br>
 🔗 <a href="https://www.linkedin.com/in/madhuri-ganipisetty-34b0712b3/">LinkedIn</a>
 </p>
 
@@ -11,11 +12,15 @@
 
 ## 🚀 Tech Stack
 
-Python | Java | C | SQL  
-Machine Learning | NLP | RAG  
-NumPy | Pandas | TensorFlow | PyTorch  
-HTML | CSS  
-Git | GitHub | Jupyter Notebook
+Programming: Python | Java | C | SQL  
+
+Machine Learning:  NLP | RAG  
+
+Data Analysis: NumPy | Pandas  
+
+Web Development: HTML | CSS  
+
+Tools: Git | GitHub | Jupyter Notebook
 
 ---
 
@@ -43,12 +48,15 @@ Developed CNN models (VGG16, ResNet, MobileNet) for crop disease classification 
 ### Heart Disease Detection
 Built a Random Forest model to predict heart disease with 85% accuracy using Python.
 
+### Personal Portfolio Website
+Designed and deployed a personal portfolio website using GitHub Pages to showcase projects, skills, and technical work.
+
 ---
 
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Madhuri26Ganipisetty&show_icons=true)
-
+![GitHub Streak](https://streak-stats.demolab.com/?user=Madhuri26Ganipisetty)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Madhuri26Ganipisetty&layout=compact)
 
 ---
@@ -57,3 +65,7 @@ Built a Random Forest model to predict heart disease with 85% accuracy using Pyt
 
 Email: madhuriganipisetty@gmail.com  
 LinkedIn: https://www.linkedin.com/in/madhuri-ganipisetty-34b0712b3/
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=Madhuri26Ganipisetty)
